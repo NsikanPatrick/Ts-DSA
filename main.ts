@@ -137,3 +137,4 @@ console.log(moveZeroes(withZeroes))
 // We create a temp var to store the initial value (0 for 1st iter.), store 1 on 0
 // move th
 
+// Program to print the squares of a sorted array
